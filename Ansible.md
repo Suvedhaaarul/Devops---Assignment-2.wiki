@@ -16,12 +16,13 @@
 ### Output
 ![](https://github.com/Suvedhaaarul/Devops---Assignment-2/blob/main/Screenshot%202024-04-02%20103246.png)
 ## v) Using multiple items while installing packages Syntax
-
+![](https://github.com/Suvedhaaarul/Devops---Assignment-2/blob/main/Screenshot%202024-04-02%20224303.png)
 ### Output
-
+![](https://github.com/Suvedhaaarul/Devops---Assignment-2/blob/main/Screenshot%202024-04-02%20224250.png)
 ## vi) Installing Multiple packages
-
+![](https://github.com/Suvedhaaarul/Devops---Assignment-2/blob/main/Screenshot%202024-04-02%20224904.png)
 ### Output
+![](https://github.com/Suvedhaaarul/Devops---Assignment-2/blob/main/Screenshot%202024-04-02%20224849.png)
 ## vii) Download and installing Apache
 ![](https://github.com/Suvedhaaarul/Devops---Assignment-2/blob/main/Screenshot%202024-04-02%20212958.png)
 ### Output
